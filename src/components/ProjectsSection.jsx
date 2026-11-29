@@ -39,7 +39,7 @@ const projects = [
         "A personal finance dashboard for managing monthly income, category budgets, and daily expenses. Includes transaction history, spending analytics, CSV exports, Firebase authentication, and secure per-user data storage.",
       image: "/projects/smartspend.png",
       tags: ["React", "Vite", "Firebase Auth", "Cloud Firestore", "Tailwind CSS", "Recharts"],
-      demoUrl: "https://smart-spend-sand.vercel.app/",
+      demoUrl: "https://smart-spend-tracker-phi.vercel.app/",
       githubUrl: "https://github.com/SyedShahidAhamed/SmartSpend/",
     },
   {
