@@ -6,9 +6,9 @@ const projects = [
       id: 2,
       title: "ShopSphere – MERN E-commerce",
       description:
-        "A full-stack e-commerce platform built with the MERN stack, featuring a React frontend and Node.js/Express backend, MongoDB data storage, product browsing, and shopping functionality.",
+        "A full-stack MERN e-commerce platform featuring React 19, Node.js, Express, and MongoDB. Includes email OTP authentication and password reset, product and category management, cart, wishlist, reviews, order tracking, admin controls, Redis caching, Docker support, email notifications, and manual UPI payment verification.",
       image: "/projects/shopsphere-mern.png",
-      tags: ["MongoDB", "Express.js", "React", "Node.js", "JavaScript"],
+      tags: ["React 19", "Node.js", "Express.js", "MongoDB", "Redis", "Docker", "JWT", "Nodemailer"],
       demoUrl: "https://shopsphere-frontend-smoky.vercel.app/",
       githubUrl: "https://github.com/SyedShahidAhamed/shopsphere-ecommerce-Web",
     },
@@ -60,7 +60,7 @@ const projects = [
       image: "/projects/Project(1).png",
       tags: ["React", "Node.js", "Express.js", "MongoDB"],
       demoUrl: "#",
-      githubUrl: "#",
+      githubUrl: "https://github.com/SyedShahidAhamed/StayNest",
     },
   {
       id: 7,
@@ -80,7 +80,7 @@ const projects = [
       image: "/projects/Project(3).png",
       tags: ["React", "Node.js", "Express.js", "MongoDB"],
       demoUrl: "#",
-      githubUrl: "#",
+      githubUrl: "https://github.com/SyedShahidAhamed/postify",
     },
   {
       id: 9,
@@ -90,7 +90,7 @@ const projects = [
       image: "/projects/project6.png",
       tags: ["Java", "Spring Boot", "React", "MySQL"],
       demoUrl: "#",
-      githubUrl: "#",
+      githubUrl: "https://github.com/SyedShahidAhamed/task-manager-fullstack",
     },
   {
       id: 10,
@@ -170,7 +170,7 @@ export const ProjectsSection = () => {
 
                 {/* Project Links */}
                 <div className="flex items-center gap-4 border-t border-border/60 pt-4">
-                  {project.demoUrl !== "#" && (
+                  {project.demoUrl && project.demoUrl !== "#" ? (
                     <a
                       href={project.demoUrl}
                       target="_blank"
@@ -181,9 +181,18 @@ export const ProjectsSection = () => {
                       <ExternalLink size={17} />
                       Live Demo
                     </a>
+                  ) : (
+                    <span
+                      aria-disabled="true"
+                      title="Live demo link not provided"
+                      className="inline-flex cursor-not-allowed items-center gap-2 text-sm font-medium text-muted-foreground/50"
+                    >
+                      <ExternalLink size={17} />
+                      Live Demo
+                    </span>
                   )}
 
-                  {project.githubUrl !== "#" && (
+                  {project.githubUrl && project.githubUrl !== "#" ? (
                     <a
                       href={project.githubUrl}
                       target="_blank"
@@ -194,6 +203,15 @@ export const ProjectsSection = () => {
                       <Github size={17} />
                       GitHub
                     </a>
+                  ) : (
+                    <span
+                      aria-disabled="true"
+                      title="GitHub repository link not provided"
+                      className="inline-flex cursor-not-allowed items-center gap-2 text-sm font-medium text-muted-foreground/50"
+                    >
+                      <Github size={17} />
+                      GitHub
+                    </span>
                   )}
                 </div>
               </div>
