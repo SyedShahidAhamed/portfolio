@@ -6,7 +6,7 @@ const projects = [
       id: 2,
       title: "ShopSphere – MERN E-commerce",
       description:
-        "A full-stack MERN e-commerce platform featuring React 19, Node.js, Express, and MongoDB. Includes email OTP authentication and password reset, product and category management, cart, wishlist, reviews, order tracking, admin controls, Redis caching, Docker support, email notifications, and manual UPI payment verification.",
+        "A full-stack online shopping platform with secure OTP-based authentication, product discovery, cart and wishlist management, customer reviews, order tracking, and admin tools. Built with React, Node.js, Express, MongoDB, Redis, and Docker.",
       image: "/projects/shopsphere-mern.png",
       tags: ["React 19", "Node.js", "Express.js", "MongoDB", "Redis", "Docker", "JWT", "Nodemailer"],
       demoUrl: "https://shopsphere-frontend-smoky.vercel.app/",
@@ -16,7 +16,7 @@ const projects = [
       id: 3,
       title: "Eventora",
       description:
-        "A MERN event-booking platform with email OTP verification, role-based admin controls, free and paid booking requests, UPI payment proof uploads, seat validation, booking management, analytics, and email notifications.",
+        "A full-stack event booking platform where users discover events and submit verified booking requests. Includes email OTP security, admin event management, seat validation, UPI payment-proof review, booking analytics, and email notifications.",
       image: "/projects/eventora.png",
       tags: ["MongoDB", "Express.js", "React", "Node.js", "JWT", "Nodemailer", "Tailwind CSS"],
       demoUrl: "https://eventora-event-booking.vercel.app/",
@@ -26,7 +26,7 @@ const projects = [
       id: 4,
       title: "SB Stocks Trading",
       description:
-        "A MERN-based paper-trading platform where users can explore stock quotes and historical data, place simulated buy/sell orders, manage virtual funds and portfolios, and track profit/loss. Includes a role-protected admin dashboard.",
+        "A paper-trading platform for exploring market data and practicing simulated stock trades without financial risk. Features virtual portfolios, buy and sell orders, profit/loss tracking, transaction history, and admin analytics.",
       image: "/projects/sb-stocks.png",
       tags: ["React", "Node.js", "Express.js", "MongoDB", "JWT", "Yahoo Finance API", "Recharts"],
       demoUrl: "https://stock-trading-app-one-phi.vercel.app/",
@@ -36,7 +36,7 @@ const projects = [
       id: 5,
       title: "SmartSpend",
       description:
-        "A personal finance and expense tracker built with React and Firebase. Users can manage monthly income, allocate category budgets, record expenses, review transaction history, export CSV reports, and explore spending analytics.",
+        "A personal finance dashboard for managing monthly income, category budgets, and daily expenses. Includes transaction history, spending analytics, CSV exports, Firebase authentication, and secure per-user data storage.",
       image: "/projects/smartspend.png",
       tags: ["React", "Vite", "Firebase Auth", "Cloud Firestore", "Tailwind CSS", "Recharts"],
       demoUrl: "https://smart-spend-sand.vercel.app/",
@@ -46,7 +46,7 @@ const projects = [
       id: 1,
       title: "ShopSphere – Java Full Stack",
       description:
-        "A full-stack e-commerce application built with Java Spring Boot and React. Includes secure JWT authentication, Spring Security, product and order APIs, Redis caching, MySQL persistence, and Docker-based services.",
+        "A full-stack e-commerce application built with Java Spring Boot and React. Features secure JWT authentication, Spring Security, product and order APIs, Redis caching, MySQL persistence, and Docker-based services.",
       image: "/projects/project4.png",
       tags: ["Java", "Spring Boot", "React", "MySQL", "Redis", "Docker", "JWT"],
       demoUrl: "#",
@@ -56,7 +56,7 @@ const projects = [
       id: 6,
       title: "StayNest",
       description:
-        "Developed a full-stack rental platform featuring property listings, user interactions, listing management, and role-based admin controls.",
+        "A full-stack rental and property-listing application designed to help users explore and manage accommodation listings. Includes listing workflows, user interactions, and role-based management features.",
       image: "/projects/Project(1).png",
       tags: ["React", "Node.js", "Express.js", "MongoDB"],
       demoUrl: "#",
@@ -66,7 +66,7 @@ const projects = [
       id: 7,
       title: "Forever",
       description:
-        "Built a full-stack e-commerce application with product listings, shopping cart functionality, and secure user authentication.",
+        "A responsive e-commerce application for browsing products and managing online purchases. Includes product listings, shopping cart functionality, and secure user authentication across a modern web interface.",
       image: "/projects/Project(2).png",
       tags: ["React", "Node.js", "Express.js", "MongoDB"],
       demoUrl: "#",
@@ -76,7 +76,7 @@ const projects = [
       id: 8,
       title: "Postify",
       description:
-        "Developed a full-stack blogging platform supporting blog management, user interactions, and role-based administrative controls.",
+        "A full-stack blogging platform for creating, managing, and interacting with posts. Supports user engagement and role-based administrative controls through a React frontend and Node.js backend.",
       image: "/projects/Project(3).png",
       tags: ["React", "Node.js", "Express.js", "MongoDB"],
       demoUrl: "#",
@@ -86,7 +86,7 @@ const projects = [
       id: 9,
       title: "Task Manager",
       description:
-        "Developed a full-stack task management application with CRUD REST APIs, a React frontend, server-side validation, and exception handling.",
+        "A full-stack task management application for organizing and tracking work. Includes CRUD operations through REST APIs, a React frontend, server-side validation, and structured exception handling.",
       image: "/projects/project6.png",
       tags: ["Java", "Spring Boot", "React", "MySQL"],
       demoUrl: "#",
@@ -96,7 +96,7 @@ const projects = [
       id: 10,
       title: "Shatify - Music Player",
       description:
-        "Built a responsive music player with reusable React components, music browsing, playback, playlists, and Firebase Firestore integration.",
+        "A responsive music player for browsing and listening to tracks through a clean interface. Built with reusable React components and Firebase integration for music data and application features.",
       image: "/projects/project7.png",
       tags: ["React", "JavaScript", "Firebase", "CSS"],
       demoUrl: "#",
@@ -149,7 +149,7 @@ export const ProjectsSection = () => {
               {/* Project Content */}
               <div className="flex flex-1 flex-col p-5 sm:p-6">
                 {/* Technology Tags */}
-                <div className="mb-4 flex flex-wrap gap-2">
+                <div className="mb-4 flex min-h-16 flex-wrap content-start gap-2">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
@@ -160,59 +160,37 @@ export const ProjectsSection = () => {
                   ))}
                 </div>
 
-                <h3 className="mb-3 text-xl font-semibold transition-colors group-hover:text-primary">
+                <h3 className="mb-3 min-h-14 text-xl font-semibold transition-colors group-hover:text-primary">
                   {project.title}
                 </h3>
 
-                <p className="mb-6 flex-1 text-sm leading-6 text-muted-foreground">
+                <p className="mb-6 min-h-[120px] flex-1 text-sm leading-6 text-muted-foreground">
                   {project.description}
                 </p>
 
                 {/* Project Links */}
                 <div className="flex items-center gap-4 border-t border-border/60 pt-4">
-                  {project.demoUrl && project.demoUrl !== "#" ? (
-                    <a
-                      href={project.demoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`View ${project.title} live demo`}
-                      className="inline-flex items-center gap-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
-                    >
-                      <ExternalLink size={17} />
-                      Live Demo
-                    </a>
-                  ) : (
-                    <span
-                      aria-disabled="true"
-                      title="Live demo link not provided"
-                      className="inline-flex cursor-not-allowed items-center gap-2 text-sm font-medium text-muted-foreground/50"
-                    >
-                      <ExternalLink size={17} />
-                      Live Demo
-                    </span>
-                  )}
+                  <a
+                    href={project.demoUrl || "#"}
+                    target={project.demoUrl && project.demoUrl !== "#" ? "_blank" : undefined}
+                    rel="noopener noreferrer"
+                    aria-label={`View ${project.title} live demo`}
+                    className="inline-flex items-center gap-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
+                  >
+                    <ExternalLink size={17} />
+                    Live Demo
+                  </a>
 
-                  {project.githubUrl && project.githubUrl !== "#" ? (
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`View ${project.title} source code on GitHub`}
-                      className="inline-flex items-center gap-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
-                    >
-                      <Github size={17} />
-                      GitHub
-                    </a>
-                  ) : (
-                    <span
-                      aria-disabled="true"
-                      title="GitHub repository link not provided"
-                      className="inline-flex cursor-not-allowed items-center gap-2 text-sm font-medium text-muted-foreground/50"
-                    >
-                      <Github size={17} />
-                      GitHub
-                    </span>
-                  )}
+                  <a
+                    href={project.githubUrl || "#"}
+                    target={project.githubUrl && project.githubUrl !== "#" ? "_blank" : undefined}
+                    rel="noopener noreferrer"
+                    aria-label={`View ${project.title} source code on GitHub`}
+                    className="inline-flex items-center gap-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
+                  >
+                    <Github size={17} />
+                    GitHub
+                  </a>
                 </div>
               </div>
             </article>
