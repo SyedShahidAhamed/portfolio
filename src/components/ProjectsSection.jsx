@@ -40,7 +40,7 @@ const projects = [
       image: "/projects/smartspend.png",
       tags: ["React", "Vite", "Firebase Auth", "Cloud Firestore", "Tailwind CSS", "Recharts"],
       demoUrl: "https://smart-spend-tracker-phi.vercel.app/",
-      githubUrl: "https://github.com/SyedShahidAhamed/SmartSpend/",
+      githubUrl: "https://github.com/SyedShahidAhamed/SmartSpend-Tracker",
     },
   {
       id: 1,
