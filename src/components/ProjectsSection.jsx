@@ -169,16 +169,16 @@ export const ProjectsSection = () => {
                 </p>
 
                 {/* Project Links */}
-                <div className="flex items-center gap-4 border-t border-border/60 pt-4">
+                <div className="mt-auto grid grid-cols-2 gap-3 border-t border-border/60 pt-4">
                   <a
                     href={project.demoUrl || "#"}
                     target={project.demoUrl && project.demoUrl !== "#" ? "_blank" : undefined}
                     rel="noopener noreferrer"
                     aria-label={`View ${project.title} live demo`}
-                    className="inline-flex items-center gap-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
+                    className="inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-border bg-secondary/50 px-3 py-2 text-sm font-semibold text-foreground/85 transition-all duration-200 hover:border-primary/50 hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                   >
-                    <ExternalLink size={17} />
-                    Live Demo
+                    <ExternalLink size={16} />
+                    <span>Live Demo</span>
                   </a>
 
                   <a
@@ -186,10 +186,10 @@ export const ProjectsSection = () => {
                     target={project.githubUrl && project.githubUrl !== "#" ? "_blank" : undefined}
                     rel="noopener noreferrer"
                     aria-label={`View ${project.title} source code on GitHub`}
-                    className="inline-flex items-center gap-2 text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
+                    className="inline-flex min-h-10 items-center justify-center gap-2 rounded-lg border border-border bg-secondary/50 px-3 py-2 text-sm font-semibold text-foreground/85 transition-all duration-200 hover:border-primary/50 hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
                   >
-                    <Github size={17} />
-                    GitHub
+                    <Github size={16} />
+                    <span>GitHub</span>
                   </a>
                 </div>
               </div>
